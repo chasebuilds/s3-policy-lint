@@ -191,6 +191,11 @@ python -m ruff check .
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
+## Related projects
+
+- [iam-policy-lab](https://github.com/chasebuilds/iam-policy-lab): offline AWS IAM policy evaluator
+- [tf-plan-lint](https://github.com/chasebuilds/tf-plan-lint): Terraform plan auditor
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Source: https://github.com/chasebuilds/s3-policy-lint
