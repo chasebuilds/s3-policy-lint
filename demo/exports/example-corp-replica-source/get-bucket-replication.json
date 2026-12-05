@@ -1,0 +1,29 @@
+{
+  "ReplicationConfiguration": {
+    "Role": "arn:aws:iam::111122223333:role/example-replication",
+    "Rules": [
+      {
+        "Destination": {
+          "Account": "777788889999",
+          "Bucket": "arn:aws:s3:::example-dr-replica"
+        },
+        "Filter": {},
+        "ID": "to-dr",
+        "Priority": 1,
+        "Status": "Enabled"
+      },
+      {
+        "Destination": {
+          "Account": "444455556666",
+          "Bucket": "arn:aws:s3:::example-partner-replica"
+        },
+        "Filter": {
+          "Prefix": "shared/"
+        },
+        "ID": "to-partner",
+        "Priority": 2,
+        "Status": "Enabled"
+      }
+    ]
+  }
+}

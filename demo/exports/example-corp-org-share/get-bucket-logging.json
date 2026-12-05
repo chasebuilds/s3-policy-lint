@@ -1,0 +1,6 @@
+{
+  "LoggingEnabled": {
+    "TargetBucket": "example-corp-access-logs",
+    "TargetPrefix": "example-corp-org-share/"
+  }
+}

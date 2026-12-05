@@ -1,0 +1,12 @@
+{
+  "Rules": [
+    {
+      "Filter": {},
+      "ID": "expire-old-versions",
+      "NoncurrentVersionExpiration": {
+        "NoncurrentDays": 90
+      },
+      "Status": "Enabled"
+    }
+  ]
+}

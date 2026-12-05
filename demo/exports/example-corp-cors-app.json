@@ -1,0 +1,117 @@
+{
+  "get-bucket-acl": {
+    "Grants": [
+      {
+        "Grantee": {
+          "DisplayName": "example-owner",
+          "ID": "1111111111111111111111111111111111111111111111111111111111111111",
+          "Type": "CanonicalUser"
+        },
+        "Permission": "FULL_CONTROL"
+      }
+    ],
+    "Owner": {
+      "DisplayName": "example-owner",
+      "ID": "1111111111111111111111111111111111111111111111111111111111111111"
+    }
+  },
+  "get-bucket-cors": {
+    "CORSRules": [
+      {
+        "AllowedHeaders": [
+          "*"
+        ],
+        "AllowedMethods": [
+          "GET",
+          "PUT",
+          "POST"
+        ],
+        "AllowedOrigins": [
+          "*"
+        ]
+      },
+      {
+        "AllowedMethods": [
+          "DELETE"
+        ],
+        "AllowedOrigins": [
+          "https://app.example.com"
+        ]
+      }
+    ]
+  },
+  "get-bucket-encryption": {
+    "ServerSideEncryptionConfiguration": {
+      "Rules": [
+        {
+          "ApplyServerSideEncryptionByDefault": {
+            "SSEAlgorithm": "AES256"
+          },
+          "BucketKeyEnabled": false
+        }
+      ]
+    }
+  },
+  "get-bucket-lifecycle-configuration": {
+    "Rules": [
+      {
+        "Filter": {},
+        "ID": "expire-old-versions",
+        "NoncurrentVersionExpiration": {
+          "NoncurrentDays": 90
+        },
+        "Status": "Enabled"
+      }
+    ]
+  },
+  "get-bucket-logging": {
+    "LoggingEnabled": {
+      "TargetBucket": "example-corp-access-logs",
+      "TargetPrefix": "example-corp-cors-app/"
+    }
+  },
+  "get-bucket-ownership-controls": {
+    "OwnershipControls": {
+      "Rules": [
+        {
+          "ObjectOwnership": "BucketOwnerEnforced"
+        }
+      ]
+    }
+  },
+  "get-bucket-policy": {
+    "Policy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Sid\": \"DenyInsecureTransport\", \"Effect\": \"Deny\", \"Principal\": \"*\", \"Action\": \"s3:*\", \"Resource\": [\"arn:aws:s3:::example-corp-cors-app\", \"arn:aws:s3:::example-corp-cors-app/*\"], \"Condition\": {\"Bool\": {\"aws:SecureTransport\": \"false\"}}}]}"
+  },
+  "get-bucket-replication": {
+    "Error": {
+      "Code": "ReplicationConfigurationNotFoundError",
+      "Message": "synthetic: configuration does not exist"
+    }
+  },
+  "get-bucket-tagging": {
+    "TagSet": [
+      {
+        "Key": "team",
+        "Value": "example"
+      }
+    ]
+  },
+  "get-bucket-versioning": {
+    "MFADelete": "Disabled",
+    "Status": "Enabled"
+  },
+  "get-bucket-website": {
+    "Error": {
+      "Code": "NoSuchWebsiteConfiguration",
+      "Message": "synthetic: configuration does not exist"
+    }
+  },
+  "get-public-access-block": {
+    "PublicAccessBlockConfiguration": {
+      "BlockPublicAcls": true,
+      "BlockPublicPolicy": true,
+      "IgnorePublicAcls": true,
+      "RestrictPublicBuckets": true
+    }
+  }
+}

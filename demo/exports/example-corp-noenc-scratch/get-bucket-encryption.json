@@ -1,0 +1,6 @@
+{
+  "Error": {
+    "Code": "ServerSideEncryptionConfigurationNotFoundError",
+    "Message": "synthetic: configuration does not exist"
+  }
+}

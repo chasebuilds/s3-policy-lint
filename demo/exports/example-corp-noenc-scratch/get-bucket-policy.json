@@ -1,0 +1,6 @@
+{
+  "Error": {
+    "Code": "NoSuchBucketPolicy",
+    "Message": "synthetic: configuration does not exist"
+  }
+}

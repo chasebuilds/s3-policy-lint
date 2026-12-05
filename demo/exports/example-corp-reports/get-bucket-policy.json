@@ -1,0 +1,3 @@
+{
+  "Policy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Sid\": \"ReadIfFromEndpoint\", \"Effect\": \"Allow\", \"Principal\": \"*\", \"Action\": \"s3:GetObject\", \"Resource\": \"arn:aws:s3:::example-corp-reports/*\", \"Condition\": {\"StringEqualsIfExists\": {\"aws:SourceVpce\": \"vpce-0f0e0d0c\"}}}]}"
+}

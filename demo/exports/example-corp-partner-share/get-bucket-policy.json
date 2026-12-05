@@ -1,0 +1,3 @@
+{
+  "Policy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Sid\": \"PartnerRead\", \"Effect\": \"Allow\", \"Principal\": {\"AWS\": [\"arn:aws:iam::444455556666:root\", \"arn:aws:iam::777788889999:role/example-reader\"]}, \"Action\": [\"s3:GetObject\", \"s3:ListBucket\"], \"Resource\": [\"arn:aws:s3:::example-corp-partner-share\", \"arn:aws:s3:::example-corp-partner-share/*\"]}, {\"Sid\": \"DenyInsecureTransport\", \"Effect\": \"Deny\", \"Principal\": \"*\", \"Action\": \"s3:*\", \"Resource\": [\"arn:aws:s3:::example-corp-partner-share\", \"arn:aws:s3:::example-corp-partner-share/*\"], \"Condition\": {\"Bool\": {\"aws:SecureTransport\": \"false\"}}}]}"
+}

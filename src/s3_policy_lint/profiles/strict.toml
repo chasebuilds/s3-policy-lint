@@ -1,0 +1,21 @@
+# s3-policy-lint strict profile: KMS and MFA delete required, ACL findings raised.
+
+[settings]
+account_id = ""
+trusted_accounts = []
+intended_public = []
+require_kms = true
+require_versioning = true
+require_mfa_delete = true
+require_logging = true
+require_tls_deny = true
+require_bucket_owner_enforced = true
+log_bucket_name_tokens = ["log", "logs", "logging", "audit", "trail", "cloudtrail", "accesslogs"]
+log_bucket_tag_values = ["logs", "logging", "audit"]
+
+[checks]
+disabled = []
+
+[severity]
+S3L019 = "medium"
+S3L015 = "medium"

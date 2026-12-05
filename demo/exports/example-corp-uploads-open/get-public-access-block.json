@@ -1,0 +1,6 @@
+{
+  "Error": {
+    "Code": "NoSuchPublicAccessBlockConfiguration",
+    "Message": "synthetic: configuration does not exist"
+  }
+}

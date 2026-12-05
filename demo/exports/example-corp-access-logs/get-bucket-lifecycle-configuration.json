@@ -1,0 +1,6 @@
+{
+  "Error": {
+    "Code": "NoSuchLifecycleConfiguration",
+    "Message": "synthetic: configuration does not exist"
+  }
+}

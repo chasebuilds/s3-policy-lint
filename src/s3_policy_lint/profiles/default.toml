@@ -1,0 +1,27 @@
+# s3-policy-lint default profile.
+# Copy this file and pass it with --profile to change what counts as a finding.
+
+[settings]
+# The account that owns the buckets. Also read from _account/get-caller-identity.json.
+account_id = ""
+# Accounts allowed to receive grants or replicas without a cross-account finding.
+trusted_accounts = []
+# Buckets that are meant to be public (for example a static website). Their public
+# read and list findings drop to info. Public write is never downgraded.
+intended_public = []
+require_kms = false
+require_versioning = true
+require_mfa_delete = false
+require_logging = true
+require_tls_deny = true
+require_bucket_owner_enforced = true
+# Name tokens and tag values that mark a bucket as a log bucket (lifecycle check).
+log_bucket_name_tokens = ["log", "logs", "logging", "audit", "trail", "cloudtrail", "accesslogs"]
+log_bucket_tag_values = ["logs", "logging", "audit"]
+
+[checks]
+# Check ids to skip entirely, for example ["S3L016"].
+disabled = []
+
+[severity]
+# Per-check overrides, for example S3L019 = "info".

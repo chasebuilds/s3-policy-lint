@@ -1,0 +1,8 @@
+{
+  "PublicAccessBlockConfiguration": {
+    "BlockPublicAcls": true,
+    "BlockPublicPolicy": false,
+    "IgnorePublicAcls": false,
+    "RestrictPublicBuckets": false
+  }
+}

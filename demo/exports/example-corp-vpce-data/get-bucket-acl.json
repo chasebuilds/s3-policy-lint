@@ -1,0 +1,16 @@
+{
+  "Grants": [
+    {
+      "Grantee": {
+        "DisplayName": "example-owner",
+        "ID": "1111111111111111111111111111111111111111111111111111111111111111",
+        "Type": "CanonicalUser"
+      },
+      "Permission": "FULL_CONTROL"
+    }
+  ],
+  "Owner": {
+    "DisplayName": "example-owner",
+    "ID": "1111111111111111111111111111111111111111111111111111111111111111"
+  }
+}

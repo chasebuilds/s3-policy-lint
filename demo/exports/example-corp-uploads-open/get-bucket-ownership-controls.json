@@ -1,0 +1,6 @@
+{
+  "Error": {
+    "Code": "OwnershipControlsNotFoundError",
+    "Message": "synthetic: configuration does not exist"
+  }
+}
